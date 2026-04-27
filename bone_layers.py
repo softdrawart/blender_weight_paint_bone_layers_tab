@@ -32,6 +32,7 @@ class DATA_UL_bone_collections(UIList):
 
         # Draw the visibility toggle icon, which is crucial for weight painting.
         layout.prop(bcoll, "is_visible", text="", emboss=False, icon='HIDE_OFF' if bcoll.is_visible else 'HIDE_ON')
+        layout.prop(bcoll, "is_solo", text="", emboss=False, icon='SOLO_ON' if bcoll.is_solo else 'SOLO_OFF')
 
 class WEIGHTPAINT_PT_bone_collections(Panel):
     bl_label = "Bone Collections"
